@@ -1,0 +1,19 @@
+# java-media-sending-domain-adr
+
+> A runnable Java architecture decision record for DNS onboarding and creator delivery in a media streaming service.
+
+## What this repository proves
+
+User outcome: A copyable Java workflow that writes domain records, verifies deliverability, and sends a creator result.
+Use case: media-domain-onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `baseUrl="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, email.domain.verify, email.send
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/media/DomainDecisionTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
